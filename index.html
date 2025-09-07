@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown 서식 제거기</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Manrope', 'sans-serif'],
+            },
+            colors: {
+              'background': '#F8F7F4', // A warm, off-white background
+              'surface': '#FFFFFF',    // The main card background
+              'primary': '#1F2937',   // Dark color for primary buttons and text
+              'primary-hover': '#374151',
+              'secondary': '#F3F4F6',  // Lighter gray for secondary buttons
+              'secondary-hover': '#E5E7EB',
+              'border': '#D1D5DB',     // Border color
+              'input-bg': '#F9FAFB',   // Input background
+              'text-primary': '#1F2937',
+              'text-secondary': '#6B7280',
+              'text-on-primary': '#FFFFFF',
+            },
+          },
+        },
+      }
+    </script>
+    <!-- Load React, ReactDOM, and Babel directly -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+</head>
+  <body class="bg-background">
+    <div id="root"></div>
+    <!-- Run the app script -->
+    <script type="text/babel" data-presets="react,typescript" src="./index.tsx"></script>
+  </body>
+</html>
